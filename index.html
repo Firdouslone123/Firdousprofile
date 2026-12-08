@@ -22,9 +22,11 @@
 
         <!-- Template Stylesheet -->
         <link href="css/style.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+        <link href="css/theme.css" rel="stylesheet">
     </head>
 
-    <body data-spy="scroll" data-target=".navbar" data-offset="51">
+    <body>
 <div class="top-bar">
         <div class="top-left">
             <div class="portfolio-icon">
@@ -74,7 +76,7 @@
                         <div class="collapse navbar-collapse" id="navbarCollapse">
                             <ul class="nav navbar-nav">
     <li class="nav-item">
-        <a class="nav-link" href="#header">Home <i class="fa fa-home"></i></a>
+        <a class="nav-link active" href="#header">Home <i class="fa fa-home"></i></a>
     </li>
     <li class="nav-item">
         <a class="nav-link" href="#about">About Me <i class="fa fa-address-card"></i></a>
@@ -90,7 +92,7 @@
     </li>
 
     <li class="nav-item">
-        <a class="nav-link" href="#portfolio">Projects<i class="fa fa-file-archive"></i></a>
+        <a class="nav-link" href="#portfolio">My Educational Website <i class="fa fa-globe"></i></a>
     </li>
     <li class="nav-item">
         <a class="nav-link" href="#books">Books Published <i class="fa fa-book"></i></a>
@@ -109,86 +111,130 @@
             </div>
            <div id="goup">
                 <!-- Header Start -->
-                <div class="header" id="header"style="height:100%;background:black;color:white;">
-                    <div class="content-inner">
-                        <p>I'm</p>
-                        <h1 style="color:white;">FIRDOUS LONE</h1>
-                        <h2></h2>
-<div class="typed-text" style="font-family:Garamond, serif; font-size:22px; margin-top:20px; font-weight:bold;">
- | MCA | BCA | Faculty | Al - Rowad International Schools | (الرواد العالمية) |
+                <div class="header home" id="header">
+                    <div class="home-grid">
+
+                        <!-- Hero -->
+                        <section class="hero">
+                            <div class="photo-ring"><img src="img/profile.jpg" alt="Firdous Lone"></div>
+                            <div class="hero-text">
+                                <span class="hero-hello">Welcome &mdash; I'm</span>
+                                <div class="name-row">
+                                    <h1>FIRDOUS LONE</h1>
+                                    <div class="hero-stats">
+                                    <div><strong>10+</strong><span>Years Experience</span></div>
+                                    <div><strong>5+</strong><span>Books Published</span></div>
+                                    <div><strong>10+</strong><span>Learning Platforms</span></div>
+                                    <div><strong>97%</strong><span>Evaluation (KSU)</span></div>
+                                    </div>
+                                </div>
+                                <div class="hero-typed"><h2></h2></div>
+<div class="typed-text">
+ | MCA | BCA | Educational Technology Specialist | Faculty | Al - Rowad International Schools | (الرواد العالمية) |
 </div>
+                                <div class="hero-chips">
+                                    <span><i class="fas fa-graduation-cap"></i> MCA</span>
+                                    <span><i class="fas fa-laptop-code"></i> BCA</span>
+                                    <span class="chip-gold"><i class="fas fa-chalkboard-teacher"></i> Educational Technology Specialist</span>
+                                    <span><i class="fas fa-school"></i> Al-Rowad International Schools</span>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Book Publications -->
+                        <div class="home-card book-card">
+                            <div class="card-head">
+                                <div class="home-card-icon"><i class="fas fa-book-open"></i></div>
+                                <div>
+                                    <h3>My Book Publications</h3>
+                                    <p>I have authored and published <strong>more than five books</strong>, reflecting my passion for writing, knowledge sharing, and academic contributions.</p>
+                                </div>
+                            </div>
+                            <div class="cell-table book-table">
+                                <a class="cell" href="https://www.amazon.com/Computer-Fundamental-Software-B-Sc-Kashmir/dp/9327210573" target="_blank">
+                                    <i class="fas fa-desktop"></i>
+                                    <div><b>Computer Fundamentals &amp; PC Software</b><small>ISBN: 9789327210573</small><em>Published &middot; Amazon</em></div>
+                                </a>
+                                <a class="cell" href="https://www.bookshopofindia.com/search.asp?action1=default&amp;bookid=9148908" target="_blank">
+                                    <i class="fas fa-server"></i>
+                                    <div><b>Operating System</b><small>ISBN: 9327210514</small><em>Published &middot; BookShopOfIndia</em></div>
+                                </a>
+                                <div class="cell">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <div><b>Digital Technology &amp; Solutions</b><small>ISBN: 978-93-93590-11-4</small><em>Published</em></div>
+                                </div>
+                                <a class="cell" href="https://www.amazon.com/dp/B0CFG3P64R" target="_blank">
+                                    <i class="fas fa-flask"></i>
+                                    <div><b>Scientific Kids: Basic V-Lab Experiments</b><small>Available on Amazon</small><em>Published &middot; Amazon</em></div>
+                                </a>
+                                <a class="cell" href="https://www.amazon.com/dp/B0GZ62T2C3" target="_blank">
+                                    <i class="fas fa-feather-alt"></i>
+                                    <div><b>Novel: Beyond The Verdict of Others</b><small>Available on Amazon</small><em>Published &middot; Amazon</em></div>
+                                </a>
+                                <a class="cell cell-more" href="#books">
+                                    <i class="fas fa-arrow-right"></i>
+                                    <div><b>View all books &amp; papers</b><small>Papers &middot; Patent</small></div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Educational Website -->
+                        <div class="home-card web-card">
+                            <div class="card-head">
+                                <div class="home-card-icon"><i class="fas fa-globe"></i></div>
+                                <div>
+                                    <h3>My Educational Website</h3>
+                                    <p>I develop interactive educational tools and digital platforms that make learning engaging, practical, and technology-driven.</p>
+                                </div>
+                            </div>
+                            <div class="cell-table tool-table">
+                                <a class="cell" href="https://loneedulabs.github.io/ComputerStudies/" data-title="My Weekly Teaching Tool" onclick="openTool(event,this)"><i class="fas fa-calendar-week"></i><span>My Weekly Teaching Tool</span></a>
+                                <a class="cell" href="https://al-rowad.github.io/flonecompiler/" data-title="My Python Compiler" onclick="openTool(event,this)"><i class="fab fa-python"></i><span>My Python Compiler</span></a>
+                                <a class="cell" href="https://loneedulabs.github.io/LMSCyber/" data-title="My Cybersecurity Platform" onclick="openTool(event,this)"><i class="fas fa-user-shield"></i><span>My Cybersecurity Platform</span></a>
+                                <a class="cell" href="https://loneedulabs.github.io/FirdousMobileApp/" data-title="My Mobile App Development Tool" onclick="openTool(event,this)"><i class="fas fa-mobile-alt"></i><span>My Mobile App Development Tool</span></a>
+                                <a class="cell" href="https://loneedulabs.github.io/PblG11/" data-title="My Project-Based Learning Tool" onclick="openTool(event,this)"><i class="fas fa-project-diagram"></i><span>My Project-Based Learning Tool</span></a>
+                                <a class="cell" href="https://learn.firdousapps.workers.dev/" data-title="My Quran Practice App - Firdausana" onclick="openTool(event,this)"><i class="fas fa-quran"></i><span>My Quran Practice App &ndash; Firdausana</span></a>
+                                <a class="cell" href="https://loneedulabs.github.io/G10LogicGates/" data-title="My Systems Engineering Tool" onclick="openTool(event,this)"><i class="fas fa-cogs"></i><span>My Systems Engineering Tool</span></a>
+                                <a class="cell" href="https://module1234.github.io/LoneAITools/" data-title="My Smart Devices Training Tool" onclick="openTool(event,this)"><i class="fas fa-microchip"></i><span>My Smart Devices Training Tool</span></a>
+                                <a class="cell" href="https://firdouslone123.github.io/LonePyAlgo/" data-title="My Algorithm Visualizer" onclick="openTool(event,this)"><i class="fas fa-code-branch"></i><span>My Algorithm Visualizer</span></a>
+                                <a class="cell cell-more cell-span3" href="#portfolio"><i class="fas fa-rocket"></i><span>And many more innovative learning solutions &rarr;</span></a>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
                 <!-- Header End -->
                 
                         
                 <!-- About Start -->
-                <div class="about" id="about"style="margin-top:0px;padding:0px;height:100%;">
+                <div class="about pro-section" id="about">
                     <div class="content-inner">
                         <div class="content-header">
                             <h2>About Me</h2>
-                        
-                        <div class="row align-items-center">
-                            <div class="col-md-6 col-lg-5">
-<img src="img/ksu.jpg" alt="Image" 
-     style="width:400px; height:450px; object-fit:cover; border-radius:10%;">
+                        </div>
+                        <div class="ab-grid">
+                            <div class="ab-photo">
+                                <img src="img/ksu.jpg" alt="Firdous Lone at King Saud University">
+                                <div class="ab-photo-cap">
+                                    <b>Firdous Lone</b>
+                                    <span>Educational Technology Specialist</span>
+                                    <span class="ab-cap-sub">MCA &middot; BCA &middot; Computer Science</span>
+                                </div>
                             </div>
-                            <div class="col-md-6 col-lg-7"style="text-align:left;margin-bottom:0px;">
-<p style="font-family: 'Times New Roman', Times, serif; font-size: 16px; line-height: 1.3; color: #2c3e50; background: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 4px solid #3498db;">
-    <span style="display: block; margin-bottom: 10px;">🎓 <strong style="color: #e74c3c;">Qualified Professional</strong> – MCA & BCA with 10+ years of experience in Teaching, Research & Development.</span>
-    
-    <span style="display: block; margin-bottom: 10px;">🏫 <strong style="color: #2ecc71;">Academic Excellence</strong> – Worked at reputed institutions including King Saud University and Alrowad International Schools.</span>
-    
-    <span style="display: block; margin-bottom: 10px;">📘 <strong style="color: #9b59b6;">Leadership Roles</strong> – Served as Head of Book Development Committee and Content Developer (presentations, guides, teaching material) at King Saud University.</span>
-    
-    <span style="display: block; margin-bottom: 10px;">🏅 <strong style="color: #f39c12;">Award-Winning Educator</strong> – Honored as Best Performing Teacher (2014–2018) at King Saud University.</span>
-    
-    <span style="display: block; margin-bottom: 10px;">📊 <strong style="color: #3498db;">Proven Impact</strong> – Achieved 97% evaluation feedback from IT Skills Department at King Saud University.</span>
-    
-    <span style="display: block; margin-bottom: 0;">🌟 <strong style="color: #e67e22;">Passionate Mentor</strong> – Dedicated to student success and innovative teaching practices.</span>
-</p>             <div class="row" style="margin-top:0px;">
-    <div class="col-md-6">
-        <div class="skills">
-            <div class="skill-name" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-family: 'Segoe UI', sans-serif;">
-                <p style="margin: 0; font-weight: 600; color: #2c3e50;">Content Development</p>
-                <p style="margin: 0; font-weight: 500; color: #7f8c8d;">90%</p>
-            </div>
-            <div class="progress" style="height: 12px; background-color: #ecf0f1; border-radius: 10px; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px;">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 85%; height: 100%; background: linear-gradient(90deg, #9b59b6, #8e44ad); border-radius: 10px; transition: width 0.8s ease-in-out;"></div>
-            </div>
-            <div class="skill-name" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-family: 'Segoe UI', sans-serif;">
-                <p style="margin: 0; font-weight: 600; color: #2c3e50;">Soft Skills</p>
-                <p style="margin: 0; font-weight: 500; color: #7f8c8d;">95%</p>
-            </div>
-            <div class="progress" style="height: 12px; background-color: #ecf0f1; border-radius: 10px; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px;">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="width: 95%; height: 100%; background: linear-gradient(90deg, #27ae60, #229954); border-radius: 10px; transition: width 0.8s ease-in-out;"></div>
-            </div>
-        </div>
-    </div>
-    <div class="col-md-6">
-        <div class="skills">
-            <div class="skill-name" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-family: 'Segoe UI', sans-serif;">
-                <p style="margin: 0; font-weight: 600; color: #2c3e50;">E-Content Designing</p>
-                <p style="margin: 0; font-weight: 500; color: #7f8c8d;">90%</p>
-            </div>
-            <div class="progress" style="height: 12px; background-color: #ecf0f1; border-radius: 10px; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px;">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%; height: 100%; background: linear-gradient(90deg, #3498db, #2980b9); border-radius: 10px; transition: width 0.8s ease-in-out;"></div>
-            </div>
-            <div class="skill-name" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-family: 'Segoe UI', sans-serif;">
-                <p style="margin: 0; font-weight: 600; color: #2c3e50;">Acadamic Skills</p>
-                <p style="margin: 0; font-weight: 500; color: #7f8c8d;">90%</p>
-            </div>
-            <div class="progress" style="height: 12px; background-color: #ecf0f1; border-radius: 10px; overflow: hidden; box-shadow: inset 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px;">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 85%; height: 100%; background: linear-gradient(90deg, #e74c3c, #c0392b); border-radius: 10px; transition: width 0.8s ease-in-out;"></div>
-            </div>
-        </div>
-    </div>
-</div>
-                        
+                            <div class="ab-main">
+                                <p class="ab-summary">I am an <b>Educational Technology Specialist</b> and Computer Science educator with a <b>Master of Computer Applications (MCA)</b> and <b>Bachelor of Computer Applications (BCA)</b>, and <b>more than 10 years</b> of experience in teaching, research and development at King Saud University and Al-Rowad International Schools. I combine classroom teaching with designing interactive learning platforms, authoring books and developing course content, and I am dedicated to student success and innovative teaching practices.</p>
+                                <div class="ab-facts">
+                                    <div><strong>10+</strong><span>Years Experience</span></div>
+                                    <div><strong>5+</strong><span>Books Published</span></div>
+                                    <div><strong>10+</strong><span>Learning Platforms</span></div>
+                                    <div><strong>97%</strong><span>Evaluation (KSU)</span></div>
+                                </div>
+                                <div class="ab-hls"><div class="ab-hl"><i class="fas fa-user-graduate"></i><div><b>Qualified Professional</b><span>MCA &amp; BCA with 10+ years in teaching, research &amp; development.</span></div></div><div class="ab-hl"><i class="fas fa-university"></i><div><b>Academic Excellence</b><span>King Saud University and Al-Rowad International Schools.</span></div></div><div class="ab-hl"><i class="fas fa-book"></i><div><b>Leadership Roles</b><span>Head of Book Development Committee and content developer at KSU.</span></div></div><div class="ab-hl"><i class="fas fa-trophy"></i><div><b>Award-Winning Educator</b><span>Best Performing Teacher (2014&ndash;2018), King Saud University.</span></div></div><div class="ab-hl"><i class="fas fa-chart-line"></i><div><b>Proven Impact</b><span>97% evaluation feedback from the KSU IT Skills Department.</span></div></div><div class="ab-hl"><i class="fas fa-laptop-code"></i><div><b>EdTech Builder</b><span>10+ interactive learning platforms and 5+ published books.</span></div></div></div>
+                                <div class="ab-skills"><div class="ab-skill"><div class="ab-skill-top"><span>Content Development</span><b>90%</b></div><div class="ab-bar"><i style="width:90%"></i></div></div><div class="ab-skill"><div class="ab-skill-top"><span>E-Content Designing</span><b>90%</b></div><div class="ab-bar"><i style="width:90%"></i></div></div><div class="ab-skill"><div class="ab-skill-top"><span>Soft Skills</span><b>95%</b></div><div class="ab-bar"><i style="width:95%"></i></div></div><div class="ab-skill"><div class="ab-skill-top"><span>Academic Skills</span><b>90%</b></div><div class="ab-bar"><i style="width:90%"></i></div></div></div>
                             </div>
                         </div>
                     </div>
-                </div>    </div>
+                </div>
                 <!-- About End -->
                 
                 <!-- Education Start -->
@@ -234,44 +280,60 @@
                 <!-- Education Start -->
                 
                 <!-- Experience Start -->
-                <div class="experience" id="experience"style="margin-top:0px;padding:0px;height:100%;">
-
+                <div class="experience pro-section" id="experience">
                     <div class="content-inner">
                         <div class="content-header">
-                            <h2>Experience</h2>
+                            <h2>Professional Experience</h2>
                         </div>
-                        <div class="row align-items-center">
-  <div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>June-2014 <i>to</i> August-2022</span>
-                                    <h3>Lecturer</h3>
-                                    <h4 style="font-size:20px;color:blue;">King Saud University</h4>
-                                    <h5>Computer Science</h5>
+                        <div class="pro-summary">
+                            <div><strong>10+</strong><span>Years in Teaching, Research &amp; Development</span></div>
+                            <div><strong>4</strong><span>Professional Roles</span></div>
+                            <div><strong>2014&ndash;18</strong><span>Best Performing Teacher, KSU</span></div>
+                            <div><strong>97%</strong><span>Evaluation Feedback, KSU</span></div>
+                        </div>
+                        <div class="timeline">
+                            <div class="tl-item">
+                                <div class="tl-dot"><i class="fas fa-school"></i></div>
+                                <div class="tl-card">
+                                    <div class="tl-top">
+                                        <div><h3>Teacher &ndash; Computer Science (Higher Grades)</h3><h4>Al-Rowad International Schools</h4></div>
+                                        <div class="tl-meta"><span class="tl-date"><i class="far fa-calendar-alt"></i> Aug 2022 &ndash; Oct 2025</span><span class="tl-loc"><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</span></div>
+                                    </div>
+                                    <ul><li>Teach Computer Studies to higher grades with a strong focus on practical, technology-driven learning.</li><li>Designed and developed 10+ interactive learning platforms, including a Python Compiler, Cybersecurity Platform, Algorithm Visualizer and Systems Engineering Tool.</li><li>Lead project-based learning (PBL) with digital planners and dashboards that guide students through each phase.</li><li>Integrate AI, cybersecurity, systems engineering and smart-device labs into the curriculum.</li></ul>
+                                    <div class="tl-tags"><span>EdTech</span><span>PBL</span><span>Curriculum Design</span><span>Digital Platforms</span></div>
                                 </div>
                             </div>
-                            <div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>Aug-2022 <i>to</i> Oct-2025</span>
-                                    <h3>Teacher</h3>
-                                    <h4>Alrowad International Schools</h4>
-                                    <h5>Computer Science</h5>
+                            <div class="tl-item">
+                                <div class="tl-dot"><i class="fas fa-university"></i></div>
+                                <div class="tl-card">
+                                    <div class="tl-top">
+                                        <div><h3>Lecturer &ndash; Computer Science</h3><h4>King Saud University</h4></div>
+                                        <div class="tl-meta"><span class="tl-date"><i class="far fa-calendar-alt"></i> Jun 2014 &ndash; Aug 2022</span><span class="tl-loc"><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</span></div>
+                                    </div>
+                                    <ul><li>Taught computer science and IT skills courses to university students.</li><li>Served as <b>Head of the Book Development Committee</b>.</li><li>Content developer for presentations, guides and teaching material used across the department.</li><li>Honoured as <b>Best Performing Teacher (2014&ndash;2018)</b> and achieved <b>97% evaluation feedback</b> from the IT Skills Department.</li></ul>
+                                    <div class="tl-tags"><span>Higher Education</span><span>Content Development</span><span>Leadership</span></div>
                                 </div>
                             </div>
-                          
-                            <div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>April-2010 <i>to</i> June-2014</span>
-                                    <h3>Lecturer</h3>
-                                    <h4>J&K Higher Education Dept</h4>
-                                    <h5>Computer Science</h5>
+                            <div class="tl-item">
+                                <div class="tl-dot"><i class="fas fa-chalkboard-teacher"></i></div>
+                                <div class="tl-card">
+                                    <div class="tl-top">
+                                        <div><h3>Lecturer &ndash; Computer Science</h3><h4>J&amp;K Higher Education Department</h4></div>
+                                        <div class="tl-meta"><span class="tl-date"><i class="far fa-calendar-alt"></i> Apr 2010 &ndash; Jun 2014</span><span class="tl-loc"><i class="fas fa-map-marker-alt"></i> Jammu &amp; Kashmir, India</span></div>
+                                    </div>
+                                    <ul><li>Delivered undergraduate computer science and computer applications courses through lectures and practical lab sessions.</li><li>Prepared course material, assignments and examinations.</li><li>Mentored students in programming and academic projects.</li></ul>
+                                    <div class="tl-tags"><span>Teaching</span><span>Lab Instruction</span><span>Assessment</span></div>
                                 </div>
                             </div>
-                            <div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>Jan-2009 <i>to</i> March-2010</span>
-                                    <h3>Software Engineer</h3>
-                                    <h4>ATS</h4>
-                                    <h5>Pune,India</h5>
+                            <div class="tl-item">
+                                <div class="tl-dot"><i class="fas fa-laptop-code"></i></div>
+                                <div class="tl-card">
+                                    <div class="tl-top">
+                                        <div><h3>Software Engineer</h3><h4>ATS</h4></div>
+                                        <div class="tl-meta"><span class="tl-date"><i class="far fa-calendar-alt"></i> Jan 2009 &ndash; Mar 2010</span><span class="tl-loc"><i class="fas fa-map-marker-alt"></i> Pune, India</span></div>
+                                    </div>
+                                    <ul><li>Worked on the design, development and testing of software applications.</li><li>Collaborated with the development team to deliver features to schedule and quality standards.</li></ul>
+                                    <div class="tl-tags"><span>Software Development</span><span>Testing</span></div>
                                 </div>
                             </div>
                         </div>
@@ -280,133 +342,80 @@
                 <!-- Experience Start -->
                 
                 <!-- Service Start -->
-                <div class="service" id="service"style="margin-top:0px;padding:0px;height:100%;">
-
-
+                <div class="service pro-section" id="service">
                     <div class="content-inner">
                         <div class="content-header">
-                       
                             <h2>Cover Letter</h2>
                         </div>
-                        <div class="row align-items-center" style="margin: -4px 0;border-bottom:1px solid grey;">
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Transform Traditional Classrooms into Smart Classrooms to enhance engagement and learning outcomes.
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Establish the Computer Science Department as an Academic Hub for other departments to access advanced academic tools.
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Provide Faculty with High-Quality Teaching & Training Materials for continuous professional development.
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Introduce <strong style="color: #2c5aa0;">AI-based Classroom Teaching Assistant</strong> (Ready).
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Implement <strong style="color: #2c5aa0;">Smart Syllabus Dashboard Tool</strong> for cross-departmental access (Ready).
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Implement <strong style="color: #2c5aa0;">Classroom Organization Tool</strong> to streamline academic activities (Ready).
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Implement <strong style="color: #2c5aa0;">Secure Examination Browser</strong> for safe and fair assessments (Ready).
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Implement <strong style="color: #2c5aa0;">Classroom Permission Manager</strong> to ensure controlled learning environments (Ready).
-            </p>
-        </div>
-    </div>
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Implement <strong style="color: #2c5aa0;">Group Discussion Tool</strong> to foster collaboration and critical thinking (Ready).
-            </p>
-        </div>
-    </div>
-    
-    <div class="col-md-6" style="padding: 2px 8px;">
-        <div class="srv-col" style="margin-bottom: 2px;">
-            <p style="margin: 0; line-height: 1.1; font-size: 16px; color: #333; font-family: 'Arial', sans-serif; padding: 2px 0;border-bottom:1px solid grey;">
-                <i class="fa fa-desktop" style="font-size: 16px; color: #2c5aa0; margin-right: 8px;"></i>Implement <strong style="color: #2c5aa0;">Virtual Lab Environment</strong> for hands-on practical learning.
-            </p>
-        </div>
-    </div>
-    
-</div>
+                        <article class="letter">
+                            <header class="letter-head">
+                                <span class="lh-name">Firdous Lone</span>
+                                <span><i class="fas fa-phone"></i> +966571391260</span>
+                                <span><i class="fas fa-envelope"></i> f.lone@pais.sch.sa</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</span>
+                            </header>
+                            <div class="letter-body">
+                                <p class="letter-to">To the Hiring Committee</p>
+                                <p class="letter-subject">Subject: Application for the role of Computer Science Head of Department / Faculty / Educational Technology Specialist</p>
+                                <p>Dear Members of the Hiring Committee,</p>
+                                <p>I am writing to express my interest in joining your institution as Computer Science Head of Department, Faculty member or Educational Technology Specialist. I hold a <b>Master of Computer Applications (MCA)</b> and a <b>Bachelor of Computer Applications (BCA)</b>, and I bring <b>more than ten years of experience</b> in teaching, research and development at King Saud University and Al-Rowad International Schools (الرواد العالمية).</p>
+                                <p>Throughout my career I have combined classroom teaching with building the digital tools that support it. I design and develop interactive educational platforms that make learning engaging, practical and technology-driven. They include my Weekly Teaching Tool, Python Compiler, Cybersecurity Platform, Mobile App Development Tool, Project-Based Learning Tool, Systems Engineering Tool, Smart Devices Training Tool, Algorithm Visualizer and the Quran practice app <i>Firdausana</i>. I have built more than ten of these learning platforms and use them directly with students.</p>
+                                <p>Writing and content development are central to my work. I have authored and published <b>more than five books</b>, including <i>Computer Fundamentals &amp; PC Software</i>, <i>Operating System</i>, <i>Digital Technology &amp; Solutions</i>, <i>Scientific Kids: Basic V-Lab Experiments</i> and the novel <i>Beyond The Verdict of Others</i>. I have also published a paper on E-Learning and Educational Data Mining and hold a patent publication in Digital Transformation. At King Saud University I served as <b>Head of the Book Development Committee</b> and as a content developer of presentations, guides and teaching material.</p>
+                                <p>My work has been recognised along the way. I was honoured as <b>Best Performing Teacher (2014&ndash;2018)</b> at King Saud University and received <b>97% evaluation feedback</b> from its IT Skills Department.</p>
+                                <p>I would welcome the opportunity to bring this blend of teaching, content development and educational technology to your team, helping to transform traditional classrooms into smart, engaging learning environments. Thank you for your time and consideration. I look forward to discussing how I can contribute.</p>
+                                <div class="letter-sign">
+                                    <p>Sincerely,</p>
+                                    <p class="sig">Firdous Lone</p>
+                                    <p>Educational Technology Specialist &middot; Al-Rowad International Schools</p>
+                                </div>
+                            </div>
+                        </article>
                     </div>
                 </div>
 
-
 <!-- QUALIFICATIONSStart -->
-<div class="qualification" id="qualification" style="margin-top:0px;padding:0px;height:100%;">
+<div class="qualification pro-section" id="qualification">
     <div class="content-inner">
         <div class="content-header">
-            <h2>ACADAMIC QUALIFICATIONS</h2>
+            <h2>Academic Qualifications</h2>
         </div>
-        <div class="row align-items-center" style="margin:3px;">
-            <table style="width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border: 1px solid #ddd;">
-                <thead>
-                    <tr style="background-color: #2c5aa0; color: white; font-weight: bold;">
-                        <th style="padding: 8px 12px; text-align: left; border: 1px solid #ddd; height: 30px;">Sno</th>
-                        <th style="padding: 8px 12px; text-align: left; border: 1px solid #ddd; height: 30px;">Degree</th>
-                        <th style="padding: 8px 12px; text-align: left; border: 1px solid #ddd; height: 30px;">Passing Year</th>
-                        <th style="padding: 8px 12px; text-align: left; border: 1px solid #ddd; height: 30px;">Div</th>
-                        <th style="padding: 8px 12px; text-align: left; border: 1px solid #ddd; height: 30px;">Country</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr style="height: 30px;">
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">1</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">Masters in Computer Applications</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">2008</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">A</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">India</td>
-                    </tr>
-                    <tr style="height: 30px;">
-                        <td style="padding: 8px 12px; border: 1px solid #ddd;">2</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd;">Bachelors in Computer Applications</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd;">2005</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd;">A</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd;">India</td>
-                    </tr>
-                    <tr style="height: 30px;">
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">3</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">Grade 12</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">2002</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">B</td>
-                        <td style="padding: 8px 12px; border: 1px solid #ddd; background-color: #f9f9f9;">India</td>
-                    </tr>
-                </tbody>
-            </table>
+        <div class="pro-summary">
+            <div><strong>MCA</strong><span>Highest Qualification</span></div>
+            <div><strong>BCA</strong><span>Undergraduate Degree</span></div>
+            <div><strong>5+</strong><span>Books Authored</span></div>
+            <div><strong>1</strong><span>Patent Publication</span></div>
+        </div>
+        <div class="q-list">
+                    <div class="q-card">
+                        <div class="q-icon"><i class="fas fa-user-graduate"></i></div>
+                        <div class="q-body">
+                            <div class="q-top"><h3>Master of Computer Applications (MCA)</h3><span class="q-year">2008</span></div>
+                            <p class="q-level">Postgraduate degree</p>
+                            <p class="q-desc">Postgraduate programme in computer applications covering advanced programming, software engineering, database management systems, computer networks and operating systems, with a final software project.</p>
+                            <div class="q-facts"><span><i class="fas fa-award"></i> Division: <b>A</b></span><span><i class="fas fa-calendar-check"></i> Passing year: <b>2008</b></span><span><i class="fas fa-globe-asia"></i> Country: <b>India</b></span></div>
+                            <div class="tl-tags"><span>Software Engineering</span><span>DBMS</span><span>Networks</span><span>Programming</span></div>
+                        </div>
+                    </div>
+                    <div class="q-card">
+                        <div class="q-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="q-body">
+                            <div class="q-top"><h3>Bachelor of Computer Applications (BCA)</h3><span class="q-year">2005</span></div>
+                            <p class="q-level">Undergraduate degree</p>
+                            <p class="q-desc">Undergraduate foundation in computer applications: programming, data structures, computer organisation, web technologies and information systems.</p>
+                            <div class="q-facts"><span><i class="fas fa-award"></i> Division: <b>A</b></span><span><i class="fas fa-calendar-check"></i> Passing year: <b>2005</b></span><span><i class="fas fa-globe-asia"></i> Country: <b>India</b></span></div>
+                            <div class="tl-tags"><span>Programming</span><span>Data Structures</span><span>Web Technologies</span></div>
+                        </div>
+                    </div>
+                    <div class="q-card">
+                        <div class="q-icon"><i class="fas fa-school"></i></div>
+                        <div class="q-body">
+                            <div class="q-top"><h3>Grade 12 (Higher Secondary)</h3><span class="q-year">2002</span></div>
+                            <p class="q-level">Senior secondary certificate</p>
+                            <p class="q-desc">Higher secondary education completed, laying the academic foundation for further studies in computing.</p>
+                            <div class="q-facts"><span><i class="fas fa-award"></i> Division: <b>B</b></span><span><i class="fas fa-calendar-check"></i> Passing year: <b>2002</b></span><span><i class="fas fa-globe-asia"></i> Country: <b>India</b></span></div>
+                            <div class="tl-tags"><span>Higher Secondary</span></div>
+                        </div>
+                    </div>
         </div>
     </div>
 </div>
@@ -414,242 +423,104 @@
                 <!-- Service Start -->
                 
                 <!-- Portfolio Start -->
-                <div class="portfolio" id="portfolio"style="margin-top:0px;padding:0px;height:100%;overflow-y:auto;">
-
-
+                <div class="portfolio showcase" id="portfolio">
                     <div class="content-inner">
                         <div class="content-header">
-                            <h2>Projects</h2>
+                            <h2>My Educational Website</h2>
                         </div>
-                           <div class="row portfolio-container">
-                            <div class="col-lg-4 col-md-6 portfolio-item web-des">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-1.jpg" class="img-fluid" alt="">
-<!-- Preview button -->
-<a href="https://al-rowad.github.io/flonecompiler/" 
-   class="link-preview" 
-   title="Preview"
-   onclick="openIframeModal(event, this.href)">
-   <i class="fa fa-eye"></i>
-</a>
-
-<!-- Modal -->
-<div id="iframeModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%;
-     background:rgba(0,0,0,0.8); z-index:999999; text-align:center;">
-  <div style="position:relative; width:85%; height:92%; margin-left:15%;margin-top:3%; background:#fff; border-radius:8px; overflow:hidden;">
- <span onclick="closeIframeModal()" 
-          style="position:absolute; bottom:15px; left:50%; transform:translateX(-50%);
-                 font-size:12px; font-weight:bold; cursor:pointer; color:#fff; 
-                 background:red; padding:5px 5px; border-radius:30px; box-shadow:0 2px 8px rgba(0,0,0,0.5);">
-          CLOSE WINDOW
-    </span>
-    <!-- Iframe content -->
-    <iframe id="iframeContent" src="" 
-            style="width:100%; height:100%; border:none;"></iframe>
-  </div>
-</div>
-
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Design</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-des">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-2.jpg" class="img-fluid" alt="">
-<a href="https://alrowadschools.github.io/swtools/" 
-   class="link-preview" 
-   title="Preview"
-   onclick="openIframeModal(event, this.href)">
-   <i class="fa fa-eye"></i>
-</a>                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Design</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-3.jpg" class="img-fluid" alt="">
-                                        <a href="https://firdouslone123.github.io/LonePyAlgo/" 
-   class="link-preview" 
-   title="Preview"
-   onclick="openIframeModal(event, this.href)">
-   <i class="fa fa-eye"></i>
-</a> 
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Development</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-4.jpg" class="img-fluid" alt="">
- <a href="https://module1234.github.io/workshop/" 
-   class="link-preview" 
-   title="Preview"
-   onclick="openIframeModal(event, this.href)">
-   <i class="fa fa-eye"></i>
-</a>                                         <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Development</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item dig-mar">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-5.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-5.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Digital Marketing</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item dig-mar">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-6.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-6.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Digital Marketing</span></a>
-                                    </figure>
-                                </div>
-                            </div>
+                        <div class="show-grid">
+                                <a class="show-card tool-card" href="https://loneedulabs.github.io/ComputerStudies/" data-title="My Weekly Teaching Tool" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-calendar-week"></i></div>
+                                    <div class="show-text"><h3>My Weekly Teaching Tool</h3><span class="show-link"><i class="fas fa-link"></i> loneedulabs.github.io/ComputerStudies</span><p>Week-by-week lessons, labs and resources in one place.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://al-rowad.github.io/flonecompiler/" data-title="My Python Compiler" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fab fa-python"></i></div>
+                                    <div class="show-text"><h3>My Python Compiler</h3><span class="show-link"><i class="fas fa-link"></i> al-rowad.github.io/flonecompiler</span><p>Write, run and test Python code right in the browser.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://loneedulabs.github.io/LMSCyber/" data-title="My Cybersecurity Platform" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-user-shield"></i></div>
+                                    <div class="show-text"><h3>My Cybersecurity Platform</h3><span class="show-link"><i class="fas fa-link"></i> loneedulabs.github.io/LMSCyber</span><span class="show-code"><i class="fas fa-key"></i> Load Cyber Lab code: <b>S23456</b></span><p>Hands-on cybersecurity labs, simulations and challenges.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://loneedulabs.github.io/FirdousMobileApp/" data-title="My Mobile App Development Tool" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-mobile-alt"></i></div>
+                                    <div class="show-text"><h3>My Mobile App Development Tool</h3><span class="show-link"><i class="fas fa-link"></i> loneedulabs.github.io/FirdousMobileApp</span><p>Guided, step-by-step app building for students.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://loneedulabs.github.io/PblG11/" data-title="My Project-Based Learning Tool" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-project-diagram"></i></div>
+                                    <div class="show-text"><h3>My Project-Based Learning Tool</h3><span class="show-link"><i class="fas fa-link"></i> loneedulabs.github.io/PblG11</span><p>Plan, track and present PBL projects phase by phase.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://learn.firdousapps.workers.dev/" data-title="My Quran Practice App - Firdausana" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-quran"></i></div>
+                                    <div class="show-text"><h3>My Quran Practice App &ndash; Firdausana</h3><span class="show-link"><i class="fas fa-link"></i> learn.firdousapps.workers.dev</span><p>Nazira and Hifz recitation practice for learners.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://loneedulabs.github.io/G10LogicGates/" data-title="My Systems Engineering Tool" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-cogs"></i></div>
+                                    <div class="show-text"><h3>My Systems Engineering Tool</h3><span class="show-link"><i class="fas fa-link"></i> loneedulabs.github.io/G10LogicGates</span><p>Design and simulate systems and logic circuits.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card" href="https://module1234.github.io/LoneAITools/" data-title="My Smart Devices Training Tool" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-microchip"></i></div>
+                                    <div class="show-text"><h3>My Smart Devices Training Tool</h3><span class="show-link"><i class="fas fa-link"></i> module1234.github.io/LoneAITools</span><p>Explore and practise with smart, connected devices.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
+                                <a class="show-card tool-card show-span4" href="https://firdouslone123.github.io/LonePyAlgo/" data-title="My Algorithm Visualizer" onclick="openTool(event,this)">
+                                    <div class="show-icon"><i class="fas fa-code-branch"></i></div>
+                                    <div class="show-text"><h3>My Algorithm Visualizer</h3><span class="show-link"><i class="fas fa-link"></i> firdouslone123.github.io/LonePyAlgo</span><p>Watch algorithms run step by step with animation.</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> In use with students</span><span class="show-open"><i class="fas fa-play-circle"></i> Open tool</span></div>
+                                </a>
                         </div>
                     </div>
                 </div>
-                <!-- Portfolio Start -->
+                <!-- Portfolio End -->
 
 <!-- Books Start -->
-                
-                <!-- Portfolio Start -->
-                <div class="portfolio" id="books"style="margin-top:0px;padding:0px;height:100%;overflow-y:auto;">
-
-
+                <div class="portfolio showcase" id="books">
                     <div class="content-inner">
                         <div class="content-header">
-                            <h2>PUBLISHED BOOKS & PAPERS</h2>
+                            <h2>Published Books &amp; Papers</h2>
                         </div>
-                           <div class="row portfolio-container">
-                        
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-des">
-    <div class="portfolio-wrap">
-        <a href="https://www.amazon.com/Computer-Fundamental-Software-B-Sc-Kashmir/dp/9327210573"
-           target="_blank"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/book.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    Computer Fundamentals & Pc Software by Lone Firdous
-                    (ISBN: 9789327210573)
-                    Amazon
-                    <span>PUBLISHED</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
-    <div class="col-lg-4 col-md-6 portfolio-item web-des">
-    <div class="portfolio-wrap">
-        <a href="https://www.amazon.com/dp/B0CFG3P64R/ref%3Dmp_s_a_1_3?keywords=Scientific%2Bkids&qid=1691787267&s=digital-text&sr=1-3"
-           target="_blank"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/book.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    Scientific Kids: Basic V-Lab Experiments: Amazon
-                    <span>PUBLISHED</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
-    <div class="col-lg-4 col-md-6 portfolio-item web-des">
-    <div class="portfolio-wrap">
-        <a href="https://www.amazon.com/dp/B0GZ62T2C3"
-           target="_blank"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/book.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    Novel: Beyond The Verdict of Others: Amazon
-                    <span>PUBLISHED</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
-                            <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-    <div class="portfolio-wrap">
-        <a href="https://www.bookshopofindia.com/search.asp?action1=default&bookid=9148908"
-           target="_blank"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/book.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    Operating System By Lone Firdous (ISBN-9327210514)
-                    <span>BookShopOfIndia</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-    <div class="portfolio-wrap">
-        <a href="#"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/book.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    Digital Technology & Solutions by Lone Firdous
-                    <span>ISBN-978-93-93590-11-4</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
-
-                           <div class="col-lg-4 col-md-6 portfolio-item dig-mar">
-    <div class="portfolio-wrap">
-        <a href="http://www.publishingindia.com/"
-           target="_blank"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/paper.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    E-Learning and Educational Data Mining
-                    <span>Paper Publication</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item dig-mar">
-    <div class="portfolio-wrap">
-        <a href="https://search.ipindia.gov.in/IPOJournal/Journal/Patent"
-           target="_blank"
-           style="display:block; text-decoration:none; color:inherit;">
-            <figure>
-                <img src="img/paper.jpg" class="img-fluid" alt="">
-                <div class="portfolio-title">
-                    DIGITAL TRANSFORMATION
-                    <span>Patent</span>
-                </div>
-            </figure>
-        </a>
-    </div>
-</div>
+                        <div class="show-grid">
+                                <a class="show-card book" href="https://www.amazon.com/Computer-Fundamental-Software-B-Sc-Kashmir/dp/9327210573" target="_blank">
+                                    <div class="show-icon"><i class="fas fa-book"></i><em>Book</em></div>
+                                    <div class="show-text"><h3>Computer Fundamentals &amp; PC Software</h3><p>ISBN: 9789327210573</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published &middot; Amazon</span></div>
+                                </a>
+                                <a class="show-card book" href="https://www.bookshopofindia.com/search.asp?action1=default&amp;bookid=9148908" target="_blank">
+                                    <div class="show-icon"><i class="fas fa-book"></i><em>Book</em></div>
+                                    <div class="show-text"><h3>Operating System</h3><p>ISBN: 9327210514</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published &middot; BookShopOfIndia</span></div>
+                                </a>
+                                <div class="show-card book">
+                                    <div class="show-icon"><i class="fas fa-book"></i><em>Book</em></div>
+                                    <div class="show-text"><h3>Digital Technology &amp; Solutions</h3><p>ISBN: 978-93-93590-11-4</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published</span></div>
+                                </div>
+                                <a class="show-card book" href="https://www.amazon.com/dp/B0CFG3P64R" target="_blank">
+                                    <div class="show-icon"><i class="fas fa-book"></i><em>Book</em></div>
+                                    <div class="show-text"><h3>Scientific Kids: Basic V-Lab Experiments</h3><p>Available on Amazon</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published &middot; Amazon</span></div>
+                                </a>
+                                <a class="show-card book" href="https://www.amazon.com/dp/B0GZ62T2C3" target="_blank">
+                                    <div class="show-icon"><i class="fas fa-book"></i><em>Novel</em></div>
+                                    <div class="show-text"><h3>Beyond The Verdict of Others</h3><p>Novel &middot; Available on Amazon</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published &middot; Amazon</span></div>
+                                </a>
+                                <a class="show-card book" href="http://www.publishingindia.com/" target="_blank">
+                                    <div class="show-icon"><i class="fas fa-file-alt"></i><em>Paper</em></div>
+                                    <div class="show-text"><h3>E-Learning and Educational Data Mining</h3><p>Research paper</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published &middot; Publishing India</span></div>
+                                </a>
+                                <a class="show-card book show-span2" href="https://search.ipindia.gov.in/IPOJournal/Journal/Patent" target="_blank">
+                                    <div class="show-icon"><i class="fas fa-certificate"></i><em>Patent</em></div>
+                                    <div class="show-text"><h3>Digital Transformation</h3><p>Patent publication</p></div>
+                                    <div class="show-foot"><span class="show-badge"><i class="fas fa-check-circle"></i> Published &middot; IP India Journal</span></div>
+                                </a>
                         </div>
                     </div>
                 </div>
@@ -723,6 +594,18 @@
             </div>
         </div>
         
+<!-- In-panel tool viewer -->
+<div id="toolViewer" class="tool-viewer" aria-hidden="true">
+  <div class="tv-bar">
+    <div class="tv-title"><i class="fas fa-desktop"></i><b id="tvTitle">Tool</b><small id="tvUrl"></small></div>
+    <div class="tv-actions">
+      <a id="tvNew" href="#" target="_blank" class="tv-btn"><i class="fas fa-external-link-alt"></i> New tab</a>
+      <button type="button" class="tv-btn tv-close" onclick="closeTool()"><i class="fas fa-times"></i> Close</button>
+    </div>
+  </div>
+  <div class="tv-loading" id="tvLoading"><i class="fas fa-circle-notch fa-spin"></i> Loading&hellip;</div>
+  <iframe id="tvFrame" title="Tool" allow="clipboard-read; clipboard-write; microphone; fullscreen" allowfullscreen></iframe>
+</div>
         <!-- Back to Top -->
             <script>
         // Simple script to handle smooth scrolling for anchor links
@@ -743,16 +626,35 @@
         });
     </script>
 <script>
-function openIframeModal(event, url) {
-  event.preventDefault(); // Stop default link behavior
-  document.getElementById("iframeContent").src = url; // Load the clicked link URL
-  document.getElementById("iframeModal").style.display = "block";
+function placeViewer() {
+  var g = document.getElementById("goup"), v = document.getElementById("toolViewer");
+  if (!g || !v) return;
+  var r = g.getBoundingClientRect();
+  v.style.top = r.top + "px"; v.style.left = r.left + "px";
+  v.style.width = r.width + "px"; v.style.height = r.height + "px";
 }
-
-function closeIframeModal() {
-  document.getElementById("iframeModal").style.display = "none";
-  document.getElementById("iframeContent").src = ""; // clear iframe
+function openTool(event, el) {
+  if (event) event.preventDefault();
+  var url = el.href || el.getAttribute("href"), title = el.getAttribute("data-title") || "Tool";
+  var v = document.getElementById("toolViewer"), f = document.getElementById("tvFrame");
+  document.getElementById("tvTitle").textContent = title;
+  document.getElementById("tvUrl").textContent = url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+  document.getElementById("tvNew").href = url;
+  document.getElementById("tvLoading").style.display = "flex";
+  f.onload = function () { document.getElementById("tvLoading").style.display = "none"; };
+  f.src = url;
+  placeViewer();
+  v.classList.add("open"); v.setAttribute("aria-hidden", "false");
 }
+function closeTool() {
+  var v = document.getElementById("toolViewer");
+  v.classList.remove("open"); v.setAttribute("aria-hidden", "true");
+  document.getElementById("tvFrame").src = "about:blank";
+}
+// kept for any old links
+function openIframeModal(event, url) { openTool(event, {href: url, getAttribute: function(){ return null; }}); }
+window.addEventListener("resize", placeViewer);
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeTool(); });
 </script>
 
         <!-- JavaScript Libraries -->
